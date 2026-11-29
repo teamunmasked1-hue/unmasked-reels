@@ -4,3 +4,4 @@
 - 2026-11-29 | silent treatment isn't space (SPACE) | contrarian | paper collage (rejected by user) | Silent treatment isn't space | unmasked_reel3_paper_v2.mp4
 - 2026-11-29 | intermittent reinforcement / why you can't forget them (LOOP) | something breaks | dark cinematic (approved direction) | You can't stop thinking about them. It isn't love. | unmasked_reel4_loop_small.mp4
 2026-11-29 | love bombing | result-first/contrarian | dark cinematic | Soulmate in Week One - Love Bombing | Soulmate in Week One - Love Bombing.mp4
+2026-11-29 | DARVO, blame flipped back on you (POINT) | pain-first | dark cinematic | Why are you the one apologizing? DARVO | 2026-11-29-darvo
