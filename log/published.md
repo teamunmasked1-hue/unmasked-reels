@@ -1,0 +1,6 @@
+# @unmasked.ps reel log (topic | angle | style | title | file)
+- 2026-11-27 | guilt phrases manipulators use (MIND) | pain-first | teal brand | 3 sentences manipulators use to make you feel guilty | unmasked_reel1_v3.mp4
+- 2026-11-29 | energy vampires / drained after talking (BATTERY) | pain-first | neon battery UI | Feel drained after talking to certain people? | unmasked_reel2_battery.mp4
+- 2026-11-29 | silent treatment isn't space (SPACE) | contrarian | paper collage (rejected by user) | Silent treatment isn't space | unmasked_reel3_paper_v2.mp4
+- 2026-11-29 | intermittent reinforcement / why you can't forget them (LOOP) | something breaks | dark cinematic (approved direction) | You can't stop thinking about them. It isn't love. | unmasked_reel4_loop_small.mp4
+2026-11-29 | love bombing | result-first/contrarian | dark cinematic | Soulmate in Week One - Love Bombing | Soulmate in Week One - Love Bombing.mp4
