@@ -5,3 +5,4 @@
 - 2026-11-29 | intermittent reinforcement / why you can't forget them (LOOP) | something breaks | dark cinematic (approved direction) | You can't stop thinking about them. It isn't love. | unmasked_reel4_loop_small.mp4
 2026-11-29 | love bombing | result-first/contrarian | dark cinematic | Soulmate in Week One - Love Bombing | Soulmate in Week One - Love Bombing.mp4
 2026-11-29 | DARVO, blame flipped back on you (POINT) | pain-first | dark cinematic | Why are you the one apologizing? DARVO | 2026-11-29-darvo
+2026-12-01 | door-in-the-face, big ask then small ask (FIRST) | self-proving | dark cinematic | Why the second ask gets a yes | 2026-12-01-door-in-the-face
