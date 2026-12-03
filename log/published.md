@@ -7,3 +7,4 @@
 2026-11-29 | DARVO, blame flipped back on you (POINT) | pain-first | dark cinematic | Why are you the one apologizing? DARVO | 2026-11-29-darvo
 2026-12-01 | door-in-the-face, big ask then small ask (FIRST) | self-proving | dark cinematic | Why the second ask gets a yes | 2026-12-01-door-in-the-face
 2026-12-02 | non-apology, 'I'm sorry you feel that way' (SORRY) | pain-first/contrarian | dark cinematic | "Sorry you feel that way" isn't sorry | 2026-12-02-non-apology
+2026-12-03 | future faking, someday keeps moving (DATE) | something breaks | dark cinematic | Their "someday" keeps moving: future faking | 2026-12-03-future-faking
