@@ -9,3 +9,4 @@
 2026-12-02 | non-apology, 'I'm sorry you feel that way' (SORRY) | pain-first/contrarian | dark cinematic | "Sorry you feel that way" isn't sorry | 2026-12-02-non-apology
 2026-12-03 | future faking, someday keeps moving (DATE) | something breaks | dark cinematic | Their "someday" keeps moving: future faking | 2026-12-03-future-faking
 2026-12-04 | spotlight effect, replaying an awkward moment (REPLAY) | result-first | dark cinematic | They probably missed your awkward moment | 2026-12-04-spotlight-effect
+2026-12-05 | weaponized incompetence, the badly done task that slides back to you (TASK) | contrarian | dark cinematic | Stop redoing it for them | 2026-12-05-weaponized-incompetence
