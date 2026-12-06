@@ -10,3 +10,4 @@
 2026-12-03 | future faking, someday keeps moving (DATE) | something breaks | dark cinematic | Their "someday" keeps moving: future faking | 2026-12-03-future-faking
 2026-12-04 | spotlight effect, replaying an awkward moment (REPLAY) | result-first | dark cinematic | They probably missed your awkward moment | 2026-12-04-spotlight-effect
 2026-12-05 | weaponized incompetence, the badly done task that slides back to you (TASK) | contrarian | dark cinematic | Stop redoing it for them | 2026-12-05-weaponized-incompetence
+2026-12-06 | triangulation, being compared to a third person (THIRD) | pain-first | dark cinematic | Why you feel like you're competing with a ghost | 2026-12-06-triangulation
