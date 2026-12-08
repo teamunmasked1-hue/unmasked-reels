@@ -13,3 +13,4 @@
 2026-12-06 | triangulation, being compared to a third person (THIRD) | pain-first | dark cinematic | Why you feel like you're competing with a ghost | 2026-12-06-triangulation
 2026-12-07 | fawning, the automatic yes before you decide (LATER) | self-proving/result-first | dark cinematic | You said yes before you even decided | 2026-12-07-fawning-automatic-yes
 2026-12-08 | backhanded compliment, praise with a put-down inside (MEAN) | something breaks | dark cinematic | That compliment was actually a put-down | 2026-12-08-backhanded-compliment
+2026-12-09 | hoovering, 'hey stranger' text as you move on (BACK) | pain-first, verb-first hook | TOON character kit (You vs Them, new look) | Stop replying to "hey stranger" texts | 2026-12-09-hoovering
