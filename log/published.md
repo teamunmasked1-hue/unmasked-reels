@@ -12,3 +12,4 @@
 2026-12-05 | weaponized incompetence, the badly done task that slides back to you (TASK) | contrarian | dark cinematic | Stop redoing it for them | 2026-12-05-weaponized-incompetence
 2026-12-06 | triangulation, being compared to a third person (THIRD) | pain-first | dark cinematic | Why you feel like you're competing with a ghost | 2026-12-06-triangulation
 2026-12-07 | fawning, the automatic yes before you decide (LATER) | self-proving/result-first | dark cinematic | You said yes before you even decided | 2026-12-07-fawning-automatic-yes
+2026-12-08 | backhanded compliment, praise with a put-down inside (MEAN) | something breaks | dark cinematic | That compliment was actually a put-down | 2026-12-08-backhanded-compliment
