@@ -14,3 +14,4 @@
 2026-12-07 | fawning, the automatic yes before you decide (LATER) | self-proving/result-first | dark cinematic | You said yes before you even decided | 2026-12-07-fawning-automatic-yes
 2026-12-08 | backhanded compliment, praise with a put-down inside (MEAN) | something breaks | dark cinematic | That compliment was actually a put-down | 2026-12-08-backhanded-compliment
 2026-12-09 | breadcrumbing, crumbs of attention with no plan (CRUMBS) | pain-first | dark cinematic noir, human voice (Chatterbox), no sfx | Breadcrumbing: Why They Text Just Enough | 2026-12-09-breadcrumbing
+2026-12-10 | orbiting, watching your story but never texting (ORBIT) | contrarian/pain-first | dark cinematic noir, human voice (Chatterbox), no sfx | Orbiting: Stop Checking Who Viewed Your Story | 2026-12-10-orbiting
