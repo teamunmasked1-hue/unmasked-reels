@@ -16,3 +16,4 @@
 2026-12-09 | breadcrumbing, crumbs of attention with no plan (CRUMBS) | pain-first | dark cinematic noir, human voice (Chatterbox), no sfx | Breadcrumbing: Why They Text Just Enough | 2026-12-09-breadcrumbing
 2026-12-10 | orbiting, watching your story but never texting (ORBIT) | contrarian/pain-first | dark cinematic noir, human voice (Chatterbox), no sfx | Orbiting: Stop Checking Who Viewed Your Story | 2026-12-10-orbiting
 2026-12-11 | gaslighting, doubting your own memory (GASLIGHT) | self-proving/pain-first | dark cinematic noir, human voice (Chatterbox), no sfx | Gaslighting: Write It Down First | 2026-12-11-gaslighting
+2026-12-12 | winter coating, an ex back just for the cold months (SPRING) | self-proving/pain-first | dark cinematic noir, human voice (Chatterbox), no sfx | Winter Coating: Why Your Ex Is Back | 2026-12-12-winter-coating
